@@ -15,6 +15,80 @@
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "MariyaBritt"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MariyaBritt/heroes_student_task.git",
+    "accountId": "a8ad2896-1cc1-461d-812e-6b0f416aa21a"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.269091524941298" />
+      <entry key="MS500" value="2.336734719191364" />
+      <entry key="S2" value="4.918298935390199" />
+      <entry key="S5" value="7.842173670598853" />
+      <entry key="S10" value="9.588662506588996" />
+      <entry key="S30" value="11.107153882216087" />
+      <entry key="S60" value="11.541327843290848" />
+      <entry key="M2" value="11.767510819553216" />
+      <entry key="M5" value="11.90623563600889" />
+      <entry key="M10" value="11.952988693384492" />
+      <entry key="M15" value="11.968630359304102" />
+      <entry key="M30" value="11.984300775980044" />
+      <entry key="H1" value="11.992146783530798" />
+      <entry key="H2" value="11.996072490207546" />
+      <entry key="H4" value="11.998036019658901" />
+      <entry key="D1" value="11.999672638626656" />
+      <entry key="W1" value="11.99995323332253" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2079954604234315" />
+      <entry key="MS500" value="2.2587900120469526" />
+      <entry key="S2" value="4.866987150265063" />
+      <entry key="S5" value="7.805079373672528" />
+      <entry key="S10" value="9.564780012374396" />
+      <entry key="S30" value="11.097596839486645" />
+      <entry key="S60" value="11.536317672510796" />
+      <entry key="M2" value="11.764945123327589" />
+      <entry key="M5" value="11.905194452247672" />
+      <entry key="M10" value="11.952465586833288" />
+      <entry key="M15" value="11.968281060510792" />
+      <entry key="M30" value="11.98412584546593" />
+      <entry key="H1" value="11.99205924788709" />
+      <entry key="H2" value="11.996028704775599" />
+      <entry key="H4" value="11.998014122538725" />
+      <entry key="D1" value="11.999668988494793" />
+      <entry key="W1" value="11.999952711860134" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7,
   "fromUser": false
@@ -30,6 +104,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/User/Desktop/heroes_student_task",
     "node.js.detected.package.eslint": "true",
@@ -37,7 +112,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
+    "project.structure.last.edited": "Artifacts",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
     "vue.rearranger.settings.migration": "true"
